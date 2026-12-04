@@ -1,0 +1,12 @@
+{
+  "name": "rspack-lazy-css-repro",
+  "private": true,
+  "scripts": {
+    "dev": "node repro.mjs",
+    "control": "node repro.mjs --no-lazy"
+  },
+  "dependencies": {
+    "@rspack/core": "2.3.6",
+    "@rspack/dev-server": "2.2.3"
+  }
+}
